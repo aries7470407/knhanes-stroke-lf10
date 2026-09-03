@@ -10,7 +10,8 @@ among adults aged 65 years or older.
 | File | Description |
 |---|---|
 | `01_main_analysis.sas` | Cohort construction, Tables 1-3, Figures 2-3, Supplementary Tables 1-6 |
-| `02_overlap_and_instrument.sas` | Analyses of conceptual overlap between self-reported sequelae status and self-reported functioning; LF-10 distributional properties |
+| `02_overlap_and_instrument.sas` | Analyses of conceptual overlap ... |
+| `supplementary/` | Supplementary Tables accompanying the article |
 | `README.md` | This file |
 
 Each program rebuilds the analytic dataset itself, so they can be run
